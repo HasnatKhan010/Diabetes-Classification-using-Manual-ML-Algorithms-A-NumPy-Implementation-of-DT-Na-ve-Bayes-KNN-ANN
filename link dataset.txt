@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/RomenJ/CorrDiabetesKaggle70k/main/diabetes_binary_5050split_health_indicators_BRFSS2015.csv
